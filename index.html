@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .conatainer{
+      text-align: center;
+      font-size: 50px;
+    }
+    .item{
+       /* display: none;  */
+    }
+    
+     @media (max-width:480px) {
+      .item1{
+       display: block;
+       background-color: aqua;
+    }
+    } 
+    @media screen and (min-width:481px) and(max-width:750px) {
+      .item2{
+       display: block;
+       background-color: greenyellow;
+    }
+    }
+     @media screen and (min-width:751px) and(max-width:900px) {
+      .item3{
+       display: block;
+       background-color: blue;
+    }
+    }
+    @media screen and (min-width:9001px) and(max-width:1280px) {
+      .item4{
+        display: block; 
+       background-color: peru;
+    }
+    }
+  </style>
+</head>
+<body>
+  <div class="conatainer">
+    <div class="item item1">Iam a Phone</div>
+    <div class="item item2">Iam a Tablet</div>
+    <div class="item item3">Iam a Laptop</div>
+    <div class="item item4">Iam a big screen Computer</div>
+    
+  </div>
+
+
+</body>
+</html>
